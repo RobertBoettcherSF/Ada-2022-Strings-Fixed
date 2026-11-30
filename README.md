@@ -1,6 +1,6 @@
 # Strings.Fixed in Ada 2022
 
-Teaching sheet. No SPARK. Wave 17.
+Teaching sheet. No SPARK.
 
 ```bash
 make && make test
